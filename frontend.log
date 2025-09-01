@@ -1,0 +1,40 @@
+Starting project at /Users/personne/Desktop/App-yama/yama
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  @react-native-async-storage/async-storage@2.2.0 - expected version: 2.1.2
+  expo@53.0.20 - expected version: 53.0.22
+  expo-router@5.1.4 - expected version: ~5.1.5
+  expo-secure-store@14.2.3 - expected version: ~14.2.4
+  expo-system-ui@5.0.10 - expected version: ~5.0.11
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ node_modules/expo-router/node/render.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web node_modules/expo-router/entry.js ▓░░░░░░░░░░░░░░░  9.0% (3/9)
+λ node_modules/expo-router/node/render.js ▓░░░░░░░░░░░░░░░  9.0% ( 77/257)
+Web node_modules/expo-router/entry.js ▓░░░░░░░░░░░░░░░  9.0% (3/9)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓░░░░░░░░░ 48.1% (328/473)
+Web node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 19.9% (125/280)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 64.1% (599/748)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓░░░░░░░░░░ 41.3% (345/555)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 76.1% (766/879)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓░░░░░ 69.9% (688/823)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 87.9% ( 922/1003)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 84.0% ( 923/1007)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 88.5% (1110/1180)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 91.2% (1131/1186)
+λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 97.6% (1234/1249)
+λ Bundled 25706ms node_modules/expo-router/node/render.js (1273 modules)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 98.4% (1227/1249)
+Web Bundled 28831ms node_modules/expo-router/entry.js (1251 modules)
+λ Bundled 53ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 509ms node_modules/expo-router/entry.js (1 module)
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 1784ms node_modules/expo-router/entry.js (1457 modules)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.14:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Aucun token trouvé, utilisation des données locales

@@ -1,0 +1,1546 @@
+
+> yama@1.0.0 start
+> expo start
+
+Starting project at /Users/personne/Desktop/App-yama/yama
+Starting Metro Bundler
+The following packages should be updated for best compatibility with the installed expo version:
+  expo@53.0.20 - expected version: 53.0.22
+  expo-router@5.1.4 - expected version: ~5.1.5
+  expo-secure-store@14.2.3 - expected version: ~14.2.4
+  expo-system-ui@5.0.10 - expected version: ~5.0.11
+Your project may not work correctly until you install the expected versions of the packages.
+Waiting on http://localhost:8081
+Logs for your project will appear below.
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 2480ms node_modules/expo-router/node/render.js (1264 modules)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 78.9% (810/912)
+Web Bundled 5268ms node_modules/expo-router/entry.js (912 modules)
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 1686ms node_modules/expo-router/entry.js (1487 modules)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 533ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 711ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+ LOG  Button pressed, navigating to checkout
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 269ms node_modules/expo-router/entry.js (1 module)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 235ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 2211ms node_modules/expo-router/entry.js (1 module)
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 106ms node_modules/expo-router/entry.js (1 module)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 327ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 476ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+ LOG  Button pressed, navigating to checkout
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 211ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 2156ms node_modules/expo-router/entry.js (1 module)
+ LOG  Button pressed, navigating to checkout
+ LOG  Button pressed, navigating to checkout
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 241ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1551ms node_modules/expo-router/entry.js (1 module)
+ LOG  Button pressed, navigating to checkout
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 138ms node_modules/expo-router/entry.js (1 module)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 201ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1834ms node_modules/expo-router/entry.js (1 module)
+ LOG  Button pressed, navigating to checkout
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 728ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 960ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Button pressed, navigating to checkout
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:40)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 582ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 663ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (211:6)
+
+  209 |       </ScrollView>
+  210 |       
+> 211 |       <View style={styles.fixedButtonContainer}>
+      |       ^
+  212 |         <TouchableOpacity 
+  213 |           style={[styles.submitButton, isLoading && styles.submitButtonDisabled]} 
+  214 |           onPress={handleSubmit}
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (211:6)
+
+[0m [90m 209 |[39m       [33m<[39m[33m/[39m[33mScrollView[39m[33m>[39m
+ [90m 210 |[39m       
+[31m[1m>[22m[39m[90m 211 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mfixedButtonContainer}[33m>[39m
+ [90m     |[39m       [31m[1m^[22m[39m
+ [90m 212 |[39m         [33m<[39m[33mTouchableOpacity[39m 
+ [90m 213 |[39m           style[33m=[39m{[styles[33m.[39msubmitButton[33m,[39m isLoading [33m&&[39m styles[33m.[39msubmitButtonDisabled]} 
+ [90m 214 |[39m           onPress[33m=[39m{handleSubmit}[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (211:6)
+
+  209 |       </ScrollView>
+  210 |       
+> 211 |       <View style={styles.fixedButtonContainer}>
+      |       ^
+  212 |         <TouchableOpacity 
+  213 |           style={[styles.submitButton, isLoading && styles.submitButtonDisabled]} 
+  214 |           onPress={handleSubmit}
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Adjacent JSX elements must be wrapped in an enclosing tag. Did you want a JSX fragment <>...</>? (211:6)
+
+[0m [90m 209 |[39m       [33m<[39m[33m/[39m[33mScrollView[39m[33m>[39m
+ [90m 210 |[39m       
+[31m[1m>[22m[39m[90m 211 |[39m       [33m<[39m[33mView[39m style[33m=[39m{styles[33m.[39mfixedButtonContainer}[33m>[39m
+ [90m     |[39m       [31m[1m^[22m[39m
+ [90m 212 |[39m         [33m<[39m[33mTouchableOpacity[39m 
+ [90m 213 |[39m           style[33m=[39m{[styles[33m.[39msubmitButton[33m,[39m isLoading [33m&&[39m styles[33m.[39msubmitButtonDisabled]} 
+ [90m 214 |[39m           onPress[33m=[39m{handleSubmit}[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+  225 |
+  226 | const styles = StyleSheet.create({
+> 227 |   container: {
+      |            ^
+  228 |     flex: 1,
+  229 |     backgroundColor: '#f8fafc',
+  230 |   },
+ ERROR  [Error: TransformError SyntaxError: /Users/personne/Desktop/App-yama/yama/app/CheckoutForm.tsx: Unexpected token, expected "}" (227:11)
+
+[0m [90m 225 |[39m
+ [90m 226 |[39m [36mconst[39m styles [33m=[39m [33mStyleSheet[39m[33m.[39mcreate({
+[31m[1m>[22m[39m[90m 227 |[39m   container[33m:[39m {
+ [90m     |[39m            [31m[1m^[22m[39m
+ [90m 228 |[39m     flex[33m:[39m [35m1[39m[33m,[39m
+ [90m 229 |[39m     backgroundColor[33m:[39m [32m'#f8fafc'[39m[33m,[39m
+ [90m 230 |[39m   }[33m,[39m[0m]
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  AuthStack (app/_layout.tsx:27:66)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  AuthStack (app/_layout.tsx:27:66)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  AuthStack (app/_layout.tsx:27:66)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Button pressed, navigating to checkout
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 229ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1730ms node_modules/expo-router/entry.js (1 module)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  AuthStack (app/_layout.tsx:27:66)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Button pressed, navigating to checkout
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  SettingsStack (app/_layout.tsx:35:67)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  SettingsStack (app/_layout.tsx:34:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  SettingsStack (app/_layout.tsx:34:5)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  AuthStack (app/_layout.tsx:26:57)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  AuthStack (app/_layout.tsx:25:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 208ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1530ms node_modules/expo-router/entry.js (1 module)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  AuthStack (app/_layout.tsx:25:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Button pressed, navigating to checkout
+ WARN  Route "./OrderDetail.tsx" is missing the required default export. Ensure a React component is exported as default.
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 390ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 2437ms node_modules/expo-router/entry.js (1 module)
+ LOG  Button pressed, navigating to checkout
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 99ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1238ms node_modules/expo-router/entry.js (1 module)
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+ LOG  Button pressed, navigating to checkout
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 111ms node_modules/expo-router/entry.js (1 module)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 93ms node_modules/expo-router/entry.js (1 module)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+ ERROR  Erreur lors de la création de la commande: [Error: Erreur lors de la création de la commande: Utilisateur non trouvé]
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Products fetched successfully: 18 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 302ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1893ms node_modules/expo-router/entry.js (1 module)
+ ERROR  Login error: [Error: Error: Bad credentials]
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+ LOG  🔍 [DEBUG] Début de création de commande...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Token récupéré: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Headers créés: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  🔍 [DEBUG] Order request: {"notes": "Commande passée via l'application mobile", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "totalAmount": 10000}
+ LOG  🔍 [DEBUG] URL: http://192.168.1.2:8082/api/public/orders/create
+ LOG  ✅ [DEBUG] Réponse reçue: {"message": "Commande créée avec succès", "order": {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35.984665", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "PENDING", "totalAmount": 10000, "userId": 13}, "orderId": 9, "success": true}
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 105ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":5}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9,"order":{"id":9,"userId":13,"productId":19,"quantity":1,"totalAmount":10000,"status":"CANCELLED","orderDate":"2025-08-28T11:23:35","shippingAddress":"Sadia Sonko\nKeur massar\nTél: 221774077867","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ WARN  Route "./drawer/OrderDetail.tsx" is missing the required default export. Ensure a React component is exported as default.
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 504ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 1988ms node_modules/expo-router/entry.js (1 module)
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9,"order":{"id":9,"userId":13,"productId":19,"quantity":1,"totalAmount":10000,"status":"CANCELLED","orderDate":"2025-08-28T11:23:35","shippingAddress":"Sadia Sonko\nKeur massar\nTél: 221774077867","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9,"order":{"id":9,"userId":13,"productId":19,"quantity":1,"totalAmount":10000,"status":"CANCELLED","orderDate":"2025-08-28T11:23:35","shippingAddress":"Sadia Sonko\nKeur massar\nTél: 221774077867","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":9,"order":{"id":9,"userId":13,"productId":19,"quantity":1,"totalAmount":10000,"status":"CANCELLED","orderDate":"2025-08-28T11:23:35","shippingAddress":"Sadia Sonko\nKeur massar\nTél: 221774077867","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4,"order":{"id":4,"userId":13,"productId":18,"quantity":1,"totalAmount":2345,"status":"PENDING","orderDate":"2025-08-27T18:56:05","shippingAddress":"Alioune  Diedhiou \nLiberté 6\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4,"order":{"id":4,"userId":13,"productId":18,"quantity":1,"totalAmount":2345,"status":"PENDING","orderDate":"2025-08-27T18:56:05","shippingAddress":"Alioune  Diedhiou \nLiberté 6\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4,"order":{"id":4,"userId":13,"productId":18,"quantity":1,"totalAmount":2345,"status":"PENDING","orderDate":"2025-08-27T18:56:05","shippingAddress":"Alioune  Diedhiou \nLiberté 6\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 105ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":5,"order":{"id":5,"userId":13,"productId":19,"quantity":1,"totalAmount":10000,"status":"PENDING","orderDate":"2025-08-27T19:09:02","shippingAddress":"Saxo  Sagna\nScat urbam\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4,"order":{"id":4,"userId":13,"productId":18,"quantity":1,"totalAmount":2345,"status":"PENDING","orderDate":"2025-08-27T18:56:05","shippingAddress":"Alioune  Diedhiou \nLiberté 6\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ ERROR  The action 'NAVIGATE' with payload {"name":"OrderDetail","params":{"orderId":4,"order":{"id":4,"userId":13,"productId":18,"quantity":1,"totalAmount":2345,"status":"PENDING","orderDate":"2025-08-27T18:56:05","shippingAddress":"Alioune  Diedhiou \nLiberté 6\nTél: 221777064364","notes":"Commande passée via l'application mobile"}}} was not handled by any navigator.
+
+Do you have a route named 'OrderDetail'?
+
+This is a development-only warning and won't be shown in production.
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ ERROR  Warning: ReferenceError: Property 'useNavigation' doesn't exist
+
+This error is located at:
+
+[0m [90m 17 |[39m
+ [90m 18 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mOrdersScreen[39m() {
+[31m[1m>[22m[39m[90m 19 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m    |[39m                      [31m[1m^[22m[39m
+ [90m 20 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 21 |[39m   [36mconst[39m [orders[33m,[39m setOrders] [33m=[39m useState[33m<[39m[33mOrder[39m[][33m>[39m([])[33m;[39m
+ [90m 22 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([36mtrue[39m)[33m;[39m[0m
+
+Call Stack
+  OrdersScreen (app/OrdersScreen.tsx:19:22)
+  MainApp (app/_layout.tsx:43:11)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ WARN  Route "./order-detail.tsx" is missing the required default export. Ensure a React component is exported as default.
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 578ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 2194ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODAxODMsImV4cCI6MTc1NjQ2NjU4M30.ycE7h2i2ZekwFVSv0R8YwdYOQv750XmLFca4UDpDFM0", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODAxODMsImV4cCI6MTc1NjQ2NjU4M30.ycE7h2i2ZekwFVSv0R8YwdYOQv750XmLFca4UDpDFM0", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Button pressed, navigating to checkout
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "user1756381507847@example.com", "id": 15, "role": "USER", "telephone": "+1234567890", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMTc1NjM4MTUwNzg0NyIsImlhdCI6MTc1NjM4MTcwNiwiZXhwIjoxNzU2NDY4MTA2fQ.5bR_Gb6SkiFEKgbespWjNm_Lh8Gonyi74LgzJimgkns", "type": "Bearer", "username": "user1756381507847"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMTc1NjM4MTUwN...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMTc1NjM4MTUwN...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1c2VyMTc1Nj...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 1, "orders": [{"id": 10, "notes": "Commande de test pour vérifier l'application", "orderDate": "2025-08-28T11:45:42", "productId": 2, "quantity": 1, "shippingAddress": "123 Test Street, Test City, 12345", "status": "PENDING", "totalAmount": 2499.99, "userId": 15}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 1, "orders": [{"id": 10, "notes": "Commande de test pour vérifier l'application", "orderDate": "2025-08-28T11:45:42", "productId": 2, "quantity": 1, "shippingAddress": "123 Test Street, Test City, 12345", "status": "PENDING", "totalAmount": 2499.99, "userId": 15}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 1
+ ERROR  Warning: Encountered two children with the same key, `.$cart-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 33 |[39m   [36mreturn[39m (
+ [90m 34 |[39m     [33m<[39m[33mStack[39m[33m.[39m[33mNavigator[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }}[33m>[39m
+[31m[1m>[22m[39m[90m 35 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"SettingsMain"[39m component[33m=[39m{[33mSettingsScreen[39m} [33m/[39m[33m>[39m
+ [90m    |[39m                                                    [31m[1m^[22m[39m
+ [90m 36 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"ChangePassword"[39m component[33m=[39m{[33mChangePasswordScreen[39m} [33m/[39m[33m>[39m
+ [90m 37 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"Admin"[39m component[33m=[39m{[33mAdminScreen[39m} [33m/[39m[33m>[39m
+ [90m 38 |[39m     [33m<[39m[33m/[39m[33mStack[39m[33m.[39m[33mNavigator[39m[33m>[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ ERROR  Warning: Encountered two children with the same key, `.$cart-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 33 |[39m   [36mreturn[39m (
+ [90m 34 |[39m     [33m<[39m[33mStack[39m[33m.[39m[33mNavigator[39m screenOptions[33m=[39m{{ headerShown[33m:[39m [36mfalse[39m }}[33m>[39m
+[31m[1m>[22m[39m[90m 35 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"SettingsMain"[39m component[33m=[39m{[33mSettingsScreen[39m} [33m/[39m[33m>[39m
+ [90m    |[39m                                                    [31m[1m^[22m[39m
+ [90m 36 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"ChangePassword"[39m component[33m=[39m{[33mChangePasswordScreen[39m} [33m/[39m[33m>[39m
+ [90m 37 |[39m       [33m<[39m[33mStack[39m[33m.[39m[33mScreen[39m name[33m=[39m[32m"Admin"[39m component[33m=[39m{[33mAdminScreen[39m} [33m/[39m[33m>[39m
+ [90m 38 |[39m     [33m<[39m[33m/[39m[33mStack[39m[33m.[39m[33mNavigator[39m[33m>[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  SettingsStack (app/_layout.tsx:35:52)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 623ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 3889ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 5
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 5
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 5
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 155ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  MainApp (app/_layout.tsx:43:49)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ ERROR  Warning: Encountered two children with the same key, `.$cart-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 30 |[39m
+ [90m 31 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mHomeScreen[39m() {
+[31m[1m>[22m[39m[90m 32 |[39m   [36mconst[39m [products[33m,[39m setProducts] [33m=[39m useState([] [36mas[39m any[])[33m;[39m
+ [90m    |[39m                                           [31m[1m^[22m[39m
+ [90m 33 |[39m   [36mconst[39m [loading[33m,[39m setLoading] [33m=[39m useState([36mtrue[39m)[33m;[39m
+ [90m 34 |[39m   [36mconst[39m [refreshing[33m,[39m setRefreshing] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 35 |[39m   [36mconst[39m [page[33m,[39m setPage] [33m=[39m useState([35m0[39m)[33m;[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  HomeScreen (app/HomeScreen.tsx:32:43)
+  MainApp (app/_layout.tsx:43:49)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ LOG  Button pressed, navigating to checkout
+ ERROR  Warning: Encountered two children with the same key, `checkout-19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m 11 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCheckoutForm[39m() {
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+[31m[1m>[22m[39m[90m 13 |[39m   [36mconst[39m { cart[33m,[39m clearCart } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                      [31m[1m^[22m[39m
+ [90m 14 |[39m   [36mconst[39m { user[33m,[39m isAuthenticated } [33m=[39m useAuth()[33m;[39m
+ [90m 15 |[39m   [36mconst[39m [isLoading[33m,[39m setIsLoading] [33m=[39m useState([36mfalse[39m)[33m;[39m
+ [90m 16 |[39m   [36mconst[39m [formData[33m,[39m setFormData] [33m=[39m useState({[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CheckoutForm (app/CheckoutForm.tsx:13:38)
+  SettingsStack (app/_layout.tsx:37:7)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ ERROR  Warning: Encountered two children with the same key, `.$19`. Keys should be unique so that components maintain their identity across updates. Non-unique keys may cause children to be duplicated and/or omitted — the behavior is unsupported and could change in a future version.
+
+[0m [90m  9 |[39m
+ [90m 10 |[39m [36mexport[39m [36mdefault[39m [36mfunction[39m [33mCartScreen[39m() {
+[31m[1m>[22m[39m[90m 11 |[39m   [36mconst[39m { cart[33m,[39m removeFromCart[33m,[39m updateQuantity[33m,[39m getCartTotal } [33m=[39m useCart()[33m;[39m
+ [90m    |[39m                                                                         [31m[1m^[22m[39m
+ [90m 12 |[39m   [36mconst[39m router [33m=[39m useRouter()[33m;[39m
+ [90m 13 |[39m   [36mconst[39m navigation [33m=[39m useNavigation[33m<[39m[33many[39m[33m>[39m()[33m;[39m
+ [90m 14 |[39m[0m
+
+Call Stack
+  Wrapper (<anonymous>)
+  CartScreen (app/Cart.tsx:11:73)
+  SettingsStack (app/_layout.tsx:37:7)
+  CartProvider (context/CartContext.tsx:31:40)
+  AuthProvider (context/AuthContext.tsx:28:40)
+  AppNavigator(./_layout.tsx) (<anonymous>)
+  RNCSafeAreaProvider (<anonymous>)
+  App (<anonymous>)
+  ErrorOverlay (<anonymous>)
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 223ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 3, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 3
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 213ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 4, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "PENDING", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 4, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "PENDING", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+ LOG  🔍 [DEBUG] OrdersScreen - Clic sur commande: 4
+ LOG  🔍 [DEBUG] OrdersScreen - Navigation vers order-detail
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 281ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 18 products
+ LOG  Button pressed, navigating to checkout
+ LOG  🔍 [DEBUG] Début de création de commande...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Token récupéré: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] Headers créés: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  🔍 [DEBUG] Order request: {"notes": "Commande passée via l'application mobile", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "totalAmount": 10000}
+ LOG  🔍 [DEBUG] URL: http://192.168.1.2:8082/api/public/orders/create
+ LOG  ✅ [DEBUG] Réponse reçue: {"message": "Commande créée avec succès", "order": {"id": 13, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T13:00:03.77574", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "status": "PENDING", "totalAmount": 10000, "userId": 13}, "orderId": 13, "success": true}
+ LOG  🔍 [DEBUG] OrderConfirmation - Clic sur Retour à l'accueil
+ LOG  🔍 [DEBUG] OrderConfirmation - Panier vidé, navigation vers la page d'accueil
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 6, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}, {"id": 12, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:55:10", "productId": 19, "quantity": 5, "shippingAddress": "Zaki Diedhiou
+Scat urbam
+Tél: 221775446206", "status": "PENDING", "totalAmount": 50000, "userId": 13}, {"id": 13, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T13:00:03", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "status": "PENDING", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 6, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}, {"id": 12, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:55:10", "productId": 19, "quantity": 5, "shippingAddress": "Zaki Diedhiou
+Scat urbam
+Tél: 221775446206", "status": "PENDING", "totalAmount": 50000, "userId": 13}, {"id": 13, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T13:00:03", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "status": "PENDING", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 6
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 160ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=1&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=1&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=1&size=10
+ LOG  Products fetched successfully: 17 products
+ LOG  🔍 [DEBUG] loadOrders - isAuthenticated: true
+ LOG  🔍 [DEBUG] loadOrders - user: {"email": "diatta@gmail.com", "id": 13, "role": "USER", "telephone": "221774077867", "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiOjE3NTYzODE3NTUsImV4cCI6MTc1NjQ2ODE1NX0.OCLNLQhPg5JEnPPhqqpa5lF1pnWYYfTzpvGIXPRWQrI", "type": "Bearer", "username": "diatta"}
+ LOG  🔍 [DEBUG] Appel API getMyOrders...
+ LOG  🔍 [DEBUG] getMyOrders - Début...
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - Token: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  🔍 [DEBUG] getMyOrders - URL: http://192.168.1.2:8082/api/public/orders/my-orders
+ LOG  🔍 [DEBUG] getMyOrders - Headers: {"Authorization": "Bearer eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLC...", "Content-Type": "application/json"}
+ LOG  ✅ [DEBUG] getMyOrders - Réponse: {"count": 6, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}, {"id": 12, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:55:10", "productId": 19, "quantity": 5, "shippingAddress": "Zaki Diedhiou
+Scat urbam
+Tél: 221775446206", "status": "PENDING", "totalAmount": 50000, "userId": 13}, {"id": 13, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T13:00:03", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  🔍 [DEBUG] Réponse API: {"count": 6, "orders": [{"id": 4, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T18:56:05", "productId": 18, "quantity": 1, "shippingAddress": "Alioune  Diedhiou 
+Liberté 6
+Tél: 221777064364", "status": "PENDING", "totalAmount": 2345, "userId": 13}, {"id": 5, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-27T19:09:02", "productId": 19, "quantity": 1, "shippingAddress": "Saxo  Sagna
+Scat urbam
+Tél: 221777064364", "status": "PENDING", "totalAmount": 10000, "userId": 13}, {"id": 9, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T11:23:35", "productId": 19, "quantity": 1, "shippingAddress": "Sadia Sonko
+Keur massar
+Tél: 221774077867", "status": "CANCELLED", "totalAmount": 10000, "userId": 13}, {"id": 11, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:48:29", "productId": 19, "quantity": 1, "shippingAddress": "Alioune  Diedhiou
+L6
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}, {"id": 12, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T12:55:10", "productId": 19, "quantity": 5, "shippingAddress": "Zaki Diedhiou
+Scat urbam
+Tél: 221775446206", "status": "PENDING", "totalAmount": 50000, "userId": 13}, {"id": 13, "notes": "Commande passée via l'application mobile", "orderDate": "2025-08-28T13:00:03", "productId": 19, "quantity": 1, "shippingAddress": "Zaki Sagna
+Test adresse 
+Tél: 221775446206", "status": "COMPLETED", "totalAmount": 10000, "userId": 13}], "success": true}
+ LOG  ✅ [DEBUG] Commandes récupérées: 6
+iOS node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+iOS Bundled 158ms node_modules/expo-router/entry.js (1 module)
+ LOG  🔍 [DEBUG] Token récupéré depuis SecureStore: eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJkaWF0dGEiLCJpYXQiO...
+ LOG  Fetching products from: http://192.168.1.2:8082/api/public/products?page=0&size=10
+ LOG  Products fetched successfully: 15 products
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+Web Bundled 907ms node_modules/expo-router/entry.js (1 module)
+λ Bundled 1865ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web node_modules/expo-router/entry.js ▓▓░░░░░░░░░░░░░░ 16.0% (4/9)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓░░░░░░░░░░░ 34.3% (269/479)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 58.8% (677/883)
+Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 89.1% (1125/1192)
+Web Bundled 11928ms node_modules/expo-router/entry.js (1244 modules)
+ LOG  [web] Logs will appear in the browser console
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 308ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 2191ms node_modules/expo-router/entry.js (1 module)
+Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+λ Bundled 67ms node_modules/expo-router/node/render.js (1 module)
+λ  WARN  "shadow*" style props are deprecated. Use "boxShadow". 
+Web Bundled 988ms node_modules/expo-router/entry.js (1 module)
